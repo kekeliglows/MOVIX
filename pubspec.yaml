@@ -1,0 +1,59 @@
+name: movix
+description: MOVIX - Anime, Movies and Series Streaming Platform.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Interface et design
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Gestion d'état
+  flutter_riverpod: ^2.6.1
+
+  # Requêtes HTTP et API
+  dio: ^5.8.0+1
+
+  # Images et affiches
+  cached_network_image: ^3.4.1
+
+  # Vidéo et streaming
+  video_player: ^2.9.5
+  chewie: ^1.11.0
+
+  # Base de données et authentification
+  supabase_flutter: ^2.8.4
+
+  # Stockage local
+  shared_preferences: ^2.5.2
+
+  # Utilitaires
+  intl: ^0.20.2
+  url_launcher: ^6.3.1
+  flutter_svg: ^2.0.17
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Ressources locales
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
